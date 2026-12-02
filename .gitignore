@@ -9,3 +9,6 @@ __pycache__/
 *.log
 *.pem
 *.key
+
+# Generated documentation output
+/site-output/
