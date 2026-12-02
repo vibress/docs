@@ -1,0 +1,195 @@
+[
+  {
+    "slug": "getting-started",
+    "title": "Getting started",
+    "summary": "Choose the right installation path for your first Vibress site.",
+    "sections": [
+      {
+        "title": "Choose a release",
+        "paragraphs": [
+          "Vibress is a self-hosted publishing platform. Start with an explicitly supported release and its own documentation. This preview is not a release announcement."
+        ]
+      },
+      {
+        "title": "Your first site",
+        "paragraphs": [
+          "Prepare a host, persistent storage, a domain and HTTPS. After deployment, complete the initial administrator setup and verify service health.",
+          "Keep backups separate from the installation host and test restoration before relying on them."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Installation guide",
+        "url": "installation.html"
+      },
+      {
+        "label": "Release history",
+        "url": "https://github.com/vibress/vibress/releases"
+      }
+    ]
+  },
+  {
+    "slug": "installation",
+    "title": "Install Vibress",
+    "summary": "Host prerequisites, source installation and the forthcoming signed distribution.",
+    "sections": [
+      {
+        "title": "Released source-based installation",
+        "paragraphs": [
+          "The v1.1.0 guide documents Linux, at least 2 vCPU, 4 GB RAM, 20 GB storage, Docker Engine 24+ and Compose v2. These are the requirements of that guide, not a claim about future releases.",
+          "Use its tagged instructions for source-based deployment; do not combine them with commands from a development branch."
+        ]
+      },
+      {
+        "title": "Planned prebuilt distribution",
+        "paragraphs": [
+          "The upcoming distribution aims to avoid a source checkout and local application compilation. Signed descriptors and immutable image digests are part of the candidate contract. No public one-command installer is advertised here until authorized artifacts and installation tests are available."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "v1.1.0 self-hosting guide",
+        "url": "https://github.com/vibress/vibress/blob/v1.1.0/docs/deployment/SELF_HOSTING.md"
+      },
+      {
+        "label": "Version selection",
+        "url": "versions.html"
+      }
+    ]
+  },
+  {
+    "slug": "operations",
+    "title": "Operate your site",
+    "summary": "Day-to-day health, configuration, access and troubleshooting.",
+    "sections": [
+      {
+        "title": "Keep services healthy",
+        "paragraphs": [
+          "Use the operational runbook for the selected release. Check service health, disk usage, database and queue availability and logs. Redact credentials before sharing diagnostics."
+        ]
+      },
+      {
+        "title": "Protect the deployment",
+        "paragraphs": [
+          "Keep PostgreSQL and Redis off the public internet. Use HTTPS, restrict access to configuration and protect administrator setup credentials.",
+          "The candidate operator CLI is not advertised as an installable npm package or a released binary."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "v1.1.0 operations manual",
+        "url": "https://github.com/vibress/vibress/blob/v1.1.0/docs/deployment/PRODUCTION.md"
+      },
+      {
+        "label": "Backup and upgrade",
+        "url": "upgrades.html"
+      },
+      {
+        "label": "Report a security issue",
+        "url": "https://github.com/vibress/vibress/blob/main/SECURITY.md"
+      }
+    ]
+  },
+  {
+    "slug": "upgrades",
+    "title": "Backups, updates and recovery",
+    "summary": "Plan upgrades without risking content or configuration.",
+    "sections": [
+      {
+        "title": "Before upgrading",
+        "paragraphs": [
+          "Read the target release notes and its supported upgrade path. Record your existing version, preserve configuration and take a verified backup of database and content. Test restoration in an isolated environment."
+        ]
+      },
+      {
+        "title": "Recover safely",
+        "paragraphs": [
+          "Check migration compatibility before rollback. Restoring an application image alone may not reverse a database migration. Follow the release-specific recovery procedure and verify data and service readiness before reopening traffic."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Release notes",
+        "url": "https://github.com/vibress/vibress/releases"
+      },
+      {
+        "label": "v1.1.0 operations manual",
+        "url": "https://github.com/vibress/vibress/blob/v1.1.0/docs/deployment/PRODUCTION.md"
+      }
+    ]
+  },
+  {
+    "slug": "developers",
+    "title": "Develop extensions",
+    "summary": "Find the documented contracts for integrations, themes and plugins.",
+    "sections": [
+      {
+        "title": "Use public contracts",
+        "paragraphs": [
+          "Start from the documentation for the version you target. Plugins and themes should use documented APIs, explicit permissions and stable contracts rather than direct database access or private internals."
+        ]
+      },
+      {
+        "title": "Design for compatibility",
+        "paragraphs": [
+          "Test the actual supported release, Arabic and RTL, keyboard navigation, responsive layouts and failure paths. Do not claim compatibility until verified."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "v1.1.0 documentation",
+        "url": "https://github.com/vibress/vibress/tree/v1.1.0/docs"
+      },
+      {
+        "label": "v1.1.0 plugins",
+        "url": "https://github.com/vibress/vibress/tree/v1.1.0/docs/08-plugins"
+      },
+      {
+        "label": "v1.1.0 themes",
+        "url": "https://github.com/vibress/vibress/tree/v1.1.0/docs/themes"
+      },
+      {
+        "label": "v1.1.0 APIs",
+        "url": "https://github.com/vibress/vibress/tree/v1.1.0/docs/10-api"
+      }
+    ]
+  },
+  {
+    "slug": "versions",
+    "title": "Documentation versions",
+    "summary": "Find the documentation that matches your installed version.",
+    "sections": [
+      {
+        "title": "Preview documentation",
+        "paragraphs": [
+          "These bilingual pages are an editorial preview, not version-specific release instructions. They link to existing tagged documentation where possible."
+        ]
+      },
+      {
+        "title": "Released documentation",
+        "paragraphs": [
+          "v1.1.0 has tagged source documentation and release notes. Check the current support policy and release history before deciding which version to deploy. New releases will receive version-specific navigation only after the artifacts and instructions are verified."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "v1.1.0 release notes",
+        "url": "https://github.com/vibress/vibress/releases/tag/v1.1.0"
+      },
+      {
+        "label": "v1.1.0 documentation",
+        "url": "https://github.com/vibress/vibress/tree/v1.1.0/docs"
+      },
+      {
+        "label": "All releases",
+        "url": "https://github.com/vibress/vibress/releases"
+      }
+    ]
+  }
+]
