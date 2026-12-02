@@ -47,3 +47,12 @@ python3 -B tests/test_browser.py --browser chromium
 ```
 
 Repeat optional browser QA with Firefox and WebKit. No production deployment workflow or publish authorization is included. Preview pages explicitly request no indexing. Review the versioned release instructions, public visibility, licensing and hosting before launch.
+
+## Continuous integration
+
+`Documentation checks` runs on pull requests targeting `main`, pushes to `main`
+and the initial documentation feature branch, and manual dispatch. Static checks
+validate the generated output and search. Three isolated Playwright jobs exercise
+Chromium, Firefox and WebKit. The workflow has read-only repository permissions,
+no deployment job, and retains a preview artifact for seven days. Preview artifacts
+are subject to repository access controls; they are not a published website.
