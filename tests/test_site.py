@@ -89,6 +89,13 @@ class SiteTest(unittest.TestCase):
             content = p.read_text()
             self.assertNotRegex(content, r'curl[^\n]{0,100}\|\s*(?:ba)?sh|npm install -g @vibress/cli|get\.vibress\.org|32eafda0')
 
+    def test_imported_guides_inventory_and_exclusions(self):
+        guides_root = ROOT / 'guides'
+        for section in ('administration', 'deployment', 'developer', 'themes'):
+            self.assertTrue(any((guides_root / section).rglob('*.md')), section)
+        self.assertFalse((guides_root / 'deployment' / 'REPOSITORY_PROTECTION_POLICY.md').exists())
+        self.assertIn('9b45e0278845c80448744e3a3926ef91d0acdab7', (guides_root / 'README.md').read_text(encoding='utf-8'))
+
 
 if __name__ == '__main__':
     unittest.main()

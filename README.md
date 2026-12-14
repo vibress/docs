@@ -6,7 +6,7 @@ Official documentation and onboarding · التوثيق الرسمي وأدلة 
 
 Own user-facing navigation, translation and versioned guides; Core remains authoritative for runtime contracts.
 
-Read [English getting started](en/getting-started.md) or [دليل البدء بالعربية](ar/getting-started.md).
+Read [English getting started](en/getting-started.md), [دليل البدء بالعربية](ar/getting-started.md), or browse the [imported reference guides](guides/README.md).
 
 ## Ecosystem
 

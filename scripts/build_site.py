@@ -9,7 +9,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 LANGS = ('en', 'ar')
-SLUGS = ('getting-started', 'installation', 'operations', 'upgrades', 'developers', 'versions')
+SLUGS = ('getting-started', 'installation', 'operations', 'upgrades', 'developers', 'guides', 'versions')
 COPY = {
     'en': dict(skip='Skip to content', brand='Vibress Docs', nav='Documentation', switch='العربية', search='Search documentation', empty='No matching pages', related='Related resources', preview='Documentation preview · Not a production release', version='Documentation versions', result='Matching pages'),
     'ar': dict(skip='انتقل إلى المحتوى', brand='توثيق Vibress', nav='التوثيق', switch='English', search='ابحث في التوثيق', empty='لا توجد صفحات مطابقة', related='موارد ذات صلة', preview='معاينة التوثيق · ليست إصدارًا إنتاجيًا', version='إصدارات التوثيق', result='الصفحات المطابقة'),

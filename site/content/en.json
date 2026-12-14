@@ -160,6 +160,49 @@
     ]
   },
   {
+    "slug": "guides",
+    "title": "Reference guides",
+    "summary": "Browse imported administration, deployment, developer SDK and theme guides.",
+    "sections": [
+      {
+        "title": "Administration and localization",
+        "paragraphs": [
+          "Covers multilingual studio administration, English and Arabic language configuration, translation workflows and publication social links."
+        ]
+      },
+      {
+        "title": "Deployment and operations",
+        "paragraphs": [
+          "Covers self-hosting, Docker and production runbooks, container distribution, trust policy, troubleshooting and server bundle inventory. Internal Core repository protection policies remain in Core."
+        ]
+      },
+      {
+        "title": "Developer SDKs and themes",
+        "paragraphs": [
+          "Documents the public Plugin SDK, Theme SDK, compatibility and versioning rules, theme specification, templating and security boundaries."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "Administration guides",
+        "url": "https://github.com/vibress/docs/tree/main/guides/administration"
+      },
+      {
+        "label": "Deployment guides",
+        "url": "https://github.com/vibress/docs/tree/main/guides/deployment"
+      },
+      {
+        "label": "Developer SDK guides",
+        "url": "https://github.com/vibress/docs/tree/main/guides/developer"
+      },
+      {
+        "label": "Theme guides",
+        "url": "https://github.com/vibress/docs/tree/main/guides/themes"
+      }
+    ]
+  },
+  {
     "slug": "versions",
     "title": "Documentation versions",
     "summary": "Find the documentation that matches your installed version.",
