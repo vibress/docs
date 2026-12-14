@@ -13,8 +13,8 @@ Core remains authoritative for runtime contracts, security policies, and release
 
 ## Provenance
 
-- Imported from [`vibress/vibress`](https://github.com/vibress/vibress) at commit `9b45e0278845c80448744e3a3926ef91d0acdab7` (`docs/administration/`, `docs/deployment/` excluding `REPOSITORY_PROTECTION_POLICY.md`, `docs/developer/`, and `docs/themes/`).
+- Imported from [`vibress/vibress`](https://github.com/vibress/vibress) at commit `4805e2c98ee681e908768f4fb6d721466917ce01` (`docs/administration/`, `docs/deployment/` excluding `REPOSITORY_PROTECTION_POLICY.md`, `docs/developer/`, and `docs/themes/`).
 
 ## العربية
 
-الأدلة المرجعية العامة للإدارة والنشر وتطوير الإضافات والثيمات، مستوردة من مستودع Core عند المراجعة `9b45e0278845c80448744e3a3926ef91d0acdab7` مع استبعاد سياسات حماية المستودع الداخلية (`REPOSITORY_PROTECTION_POLICY.md`). يبقى مستودع Core هو المرجع المعتمد لعقود التشغيل والإصدارات.
+الأدلة المرجعية العامة للإدارة والنشر وتطوير الإضافات والثيمات، مستوردة من مستودع Core عند المراجعة `4805e2c98ee681e908768f4fb6d721466917ce01` مع استبعاد سياسات حماية المستودع الداخلية (`REPOSITORY_PROTECTION_POLICY.md`). يبقى مستودع Core هو المرجع المعتمد لعقود التشغيل والإصدارات.

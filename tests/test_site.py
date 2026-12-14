@@ -94,7 +94,8 @@ class SiteTest(unittest.TestCase):
         for section in ('administration', 'deployment', 'developer', 'themes'):
             self.assertTrue(any((guides_root / section).rglob('*.md')), section)
         self.assertFalse((guides_root / 'deployment' / 'REPOSITORY_PROTECTION_POLICY.md').exists())
-        self.assertIn('9b45e0278845c80448744e3a3926ef91d0acdab7', (guides_root / 'README.md').read_text(encoding='utf-8'))
+        self.assertIn('4805e2c98ee681e908768f4fb6d721466917ce01', (guides_root / 'README.md').read_text(encoding='utf-8'))
+        self.assertNotIn('../../VIBRESS_THEME_DESIGNER_PACKAGE/', (guides_root / 'themes' / 'developer-guide.md').read_text(encoding='utf-8'))
 
 
 if __name__ == '__main__':
