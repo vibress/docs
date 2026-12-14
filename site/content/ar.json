@@ -160,6 +160,49 @@
     ]
   },
   {
+    "slug": "guides",
+    "title": "الأدلة المرجعية",
+    "summary": "تصفح أدلة الإدارة والنشر وتطوير الإضافات والثيمات المستوردة من Core.",
+    "sections": [
+      {
+        "title": "الإدارة وتعدد اللغات",
+        "paragraphs": [
+          "تغطي إدارة الاستوديو متعدد اللغات وإعدادات اللغتين العربية والإنجليزية ومسار الترجمة وروابط التواصل الاجتماعي للمنشور."
+        ]
+      },
+      {
+        "title": "النشر والتشغيل",
+        "paragraphs": [
+          "تغطي الاستضافة الذاتية وDocker ودليل الإنتاج وتوزيع الحاويات وسياسة الثقة واستكشاف الأخطاء. تبقى سياسات حماية المستودع الداخلية ضمن Core."
+        ]
+      },
+      {
+        "title": "حزم التطوير والثيمات",
+        "paragraphs": [
+          "توثق حزمة تطوير الإضافات وحزمة تطوير الثيمات وقواعد التوافق والإصدارات ومواصفات الثيمات والقوالب والأمان."
+        ]
+      }
+    ],
+    "links": [
+      {
+        "label": "أدلة الإدارة",
+        "url": "https://github.com/vibress/docs/tree/main/guides/administration"
+      },
+      {
+        "label": "أدلة النشر",
+        "url": "https://github.com/vibress/docs/tree/main/guides/deployment"
+      },
+      {
+        "label": "أدلة المطورين (SDK)",
+        "url": "https://github.com/vibress/docs/tree/main/guides/developer"
+      },
+      {
+        "label": "أدلة الثيمات",
+        "url": "https://github.com/vibress/docs/tree/main/guides/themes"
+      }
+    ]
+  },
+  {
     "slug": "versions",
     "title": "إصدارات التوثيق",
     "summary": "اختر التوثيق الموافق لإصدارك المثبت.",
