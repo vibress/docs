@@ -64,6 +64,8 @@ required variable is missing or insecure, the process halts immediately with
 | `SMTP_FROM`                     |   Yes    | Outbound sender identity (`Vibress <no-reply@domain.com>`).        |
 | `STORAGE_PROVIDER`              |   Yes    | `local` for container volumes, or `s3` for AWS S3 / Cloudflare R2. |
 
+> **Stripe-Free Production Mode:** When both `STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET` are omitted, production startup succeeds with `billing.enabled = false` (`UnconfiguredBillingProvider`) and Admin settings UI reflects the authoritative `capabilities.billing.enabled` flag (EN/AR + RTL). Partial, malformed, test-mode, or placeholder Stripe values fail closed during boot validation.
+
 ---
 
 ## 3. Database Deployment & Migration Safety
@@ -74,6 +76,7 @@ required variable is missing or insecure, the process halts immediately with
   ```bash
   docker compose -f compose.prod.yml run --rm migrate
   ```
+- **RC.2 Upgrade & Rollback (`v1.2.0-rc.1` → `v1.2.0-rc.2`, `RELEASE_PUBLICATION_FROZEN`):** Back up PostgreSQL with `./scripts/backup.sh` first. Once `v1.2.0-rc.2` container digests are published, pull verified digests, run `docker compose -f compose.dist.yml run --rm migrate` (additive migrations `0000`–`0081`; `0061` unchanged), and restart services. To roll back, pin `compose.dist.yml` back to immutable `v1.2.0-rc.1` digests and restore the pre-upgrade database backup via `./scripts/restore.sh` if needed.
 
 ---
 

@@ -14,6 +14,7 @@ Core remains authoritative for runtime contracts, security policies, and release
 ## Provenance
 
 - Imported from [`vibress/vibress`](https://github.com/vibress/vibress) at commit `4805e2c98ee681e908768f4fb6d721466917ce01` (`docs/administration/`, `docs/deployment/` excluding `REPOSITORY_PROTECTION_POLICY.md`, `docs/developer/`, and `docs/themes/`).
+- Synchronized RC.2 upgrade/rollback notes (`v1.2.0-rc.1` → `v1.2.0-rc.2`) and Stripe-free installation guidance from Core candidate `7e76c661` (`chore/prepare-v1.2.0-rc.2`).
 
 ## العربية
 

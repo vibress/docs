@@ -72,6 +72,8 @@ STORAGE_PROVIDER=local
 STORAGE_LOCAL_ROOT=/repo/content/media
 ```
 
+> **Stripe-Free Installation (Optional Billing):** `STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET` are optional. Omitting both starts Vibress cleanly with paid billing disabled (`billing.enabled = false`, `UnconfiguredBillingProvider`) while setup, publishing, and free memberships remain fully operational. Partial, malformed, test-mode, or placeholder Stripe credentials fail closed at startup.
+
 ### Step 3: Run Canonical Production Deployment
 
 Execute the canonical deployment script which handles preflight, backups,
@@ -247,3 +249,10 @@ git pull origin main --tags
 git checkout v1.2.0
 ./scripts/deploy-production.sh
 ```
+
+#### Upgrading & Rollback (`v1.2.0-rc.1` → `v1.2.0-rc.2`)
+
+> **Release Status:** `v1.2.0-rc.2` is currently an unreleased candidate (`RELEASE_PUBLICATION_FROZEN`) pending explicit Project Owner authorization. Do not pull unpublished tags until release publication is authorized.
+
+- **Upgrade:** Back up PostgreSQL via `./scripts/backup.sh` before upgrading. Once `v1.2.0-rc.2` digests are published, pull the verified digests, run `docker compose -f compose.dist.yml run --rm migrate` (additive migrations `0000`–`0081`; migration `0061` is unchanged), and restart services. Existing Stripe-enabled `.env` files require no changes; new installations may omit `STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET`.
+- **Rollback:** Pin `compose.dist.yml` back to the immutable `v1.2.0-rc.1` image digests and restore the pre-upgrade database backup via `./scripts/restore.sh` if needed.
