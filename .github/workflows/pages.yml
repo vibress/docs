@@ -21,6 +21,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Configure GitHub Pages
+        if: vars.DOCS_PAGES_DEPLOY_ENABLED == 'true'
         uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
       - name: Verify static site and local search
         run: |
@@ -30,12 +31,14 @@ jobs:
       - name: Build static documentation site
         run: python3 -B scripts/build_site.py _site
       - name: Upload Pages artifact
+        if: vars.DOCS_PAGES_DEPLOY_ENABLED == 'true'
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:
           path: _site
 
   deploy:
     needs: build
+    if: vars.DOCS_PAGES_DEPLOY_ENABLED == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     permissions:
