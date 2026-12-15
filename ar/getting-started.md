@@ -1,6 +1,6 @@
 # البدء مع Vibress
 
-Vibress منصة نشر واستضافة ذاتية. اختر إصدارًا مدعومًا محددًا، وراجع [ملاحظات الإصدارات](https://github.com/vibress/vibress/releases) قبل التثبيت. مرشح التوزيع الحالي ليس إصدارًا إنتاجيًا معتمدًا؛ اتبع [دليل الاستضافة الذاتية](https://github.com/vibress/vibress/blob/main/docs/deployment/SELF_HOSTING.md) الموافق لإصدارك.
+Vibress منصة نشر واستضافة ذاتية. اختر إصدارًا مدعومًا محددًا، وراجع [ملاحظات الإصدارات](https://github.com/vibress/vibress/releases) قبل التثبيت. مرشح التوزيع الحالي ليس إصدارًا إنتاجيًا معتمدًا؛ اتبع [دليل الاستضافة الذاتية](https://github.com/vibress/docs/blob/main/guides/deployment/SELF_HOSTING.md) الموافق لإصدارك.
 
 ## قبل التثبيت
 
@@ -12,7 +12,7 @@ Vibress منصة نشر واستضافة ذاتية. اختر إصدارًا م�
 
 ## المساعدة
 
-- [دليل الاستضافة الذاتية](https://github.com/vibress/vibress/blob/main/docs/deployment/SELF_HOSTING.md)
+- [دليل الاستضافة الذاتية](https://github.com/vibress/docs/blob/main/guides/deployment/SELF_HOSTING.md)
 - [الإصدارات](https://github.com/vibress/vibress/releases)
 - [سياسة الأمان](https://github.com/vibress/vibress/blob/main/SECURITY.md)
 
