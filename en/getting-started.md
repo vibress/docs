@@ -1,6 +1,6 @@
 # Getting started with Vibress
 
-Vibress is a self-hosted publishing platform. Choose an explicit supported release and read its [release notes](https://github.com/vibress/vibress/releases) before deploying. The distribution candidate is not an authorized production release; use the current release's [self-hosting instructions](https://github.com/vibress/vibress/blob/main/docs/deployment/SELF_HOSTING.md), not an unreviewed development branch.
+Vibress is a self-hosted publishing platform. Choose an explicit supported release and read its [release notes](https://github.com/vibress/vibress/releases) before deploying. The distribution candidate is not an authorized production release; use the current release's [self-hosting instructions](https://github.com/vibress/docs/blob/main/guides/deployment/SELF_HOSTING.md), not an unreviewed development branch.
 
 ## Before installation
 
@@ -12,7 +12,7 @@ Complete the initial administrator setup via the documented setup flow. Restrict
 
 ## Get help
 
-- [Core self-hosting](https://github.com/vibress/vibress/blob/main/docs/deployment/SELF_HOSTING.md)
+- [Core self-hosting](https://github.com/vibress/docs/blob/main/guides/deployment/SELF_HOSTING.md)
 - [Core releases](https://github.com/vibress/vibress/releases)
 - [Security policy](https://github.com/vibress/vibress/blob/main/SECURITY.md)
 
