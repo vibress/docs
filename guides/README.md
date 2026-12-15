@@ -14,7 +14,7 @@ Core remains authoritative for runtime contracts, security policies, and release
 ## Provenance
 
 - Imported from [`vibress/vibress`](https://github.com/vibress/vibress) at commit `4805e2c98ee681e908768f4fb6d721466917ce01` (`docs/administration/`, `docs/deployment/` excluding `REPOSITORY_PROTECTION_POLICY.md`, `docs/developer/`, and `docs/themes/`).
-- Synchronized RC.2 upgrade/rollback notes (`v1.2.0-rc.1` → `v1.2.0-rc.2`) and Stripe-free installation guidance from Core candidate `7e76c661` (`chore/prepare-v1.2.0-rc.2`).
+- Synchronized Core `0.2.0` early-development version reset (`VIBRESS_VERSION=0.2.0`, SemVer transition warning from legacy `1.2.0-rc.*`, forward-only migrations `0000`–`0081`, and Stripe-free installation guidance; historical `v1.1.0` and `v1.2.0-rc.1` references preserved as immutable records).
 
 ## العربية
 

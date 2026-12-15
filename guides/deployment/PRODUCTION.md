@@ -76,7 +76,7 @@ required variable is missing or insecure, the process halts immediately with
   ```bash
   docker compose -f compose.prod.yml run --rm migrate
   ```
-- **RC.2 Upgrade & Rollback (`v1.2.0-rc.1` → `v1.2.0-rc.2`, `RELEASE_PUBLICATION_FROZEN`):** Back up PostgreSQL with `./scripts/backup.sh` first. Once `v1.2.0-rc.2` container digests are published, pull verified digests, run `docker compose -f compose.dist.yml run --rm migrate` (additive migrations `0000`–`0081`; `0061` unchanged), and restart services. To roll back, pin `compose.dist.yml` back to immutable `v1.2.0-rc.1` digests and restore the pre-upgrade database backup via `./scripts/restore.sh` if needed.
+- **Core `0.2.0` Early-Development Reset Upgrade & Rollback (`VIBRESS_VERSION=0.2.0`, `RELEASE_PUBLICATION_FROZEN`):** Core intentionally reset from legacy pre-GA `1.2.0-rc.*` candidate versioning to the `0.x` early-development SemVer line (`0.2.0`). Historical published tags (`v1.1.0`, `v1.2.0-rc.1`) remain immutable; because SemVer sorters treat `1.x` as higher than `0.2.0`, pin `VIBRESS_VERSION=0.2.0` and explicit image digests rather than relying on unpinned auto-selection. Back up PostgreSQL with `./scripts/backup.sh` first. Once `v0.2.0` container digests are published, pull verified digests, run `docker compose -f compose.dist.yml run --rm migrate` (forward-only additive migrations `0000`–`0081`; `0061` unchanged), and restart services. To roll back, pin `compose.dist.yml` back to the prior immutable image digests (e.g. historical `v1.2.0-rc.1` or `v1.1.0`) and restore the pre-upgrade database backup via `./scripts/restore.sh` (migrations are forward-only).
 
 ---
 

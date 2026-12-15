@@ -246,13 +246,13 @@ Pre-upgrade backups are mandatory. Run the backup command matching your storage 
 
 # Pull release and deploy (deploy-production.sh automatically enforces pre-deployment upgrade backups):
 git pull origin main --tags
-git checkout v1.2.0
+git checkout v0.2.0 # or your verified release tag / VIBRESS_VERSION=0.2.0
 ./scripts/deploy-production.sh
 ```
 
-#### Upgrading & Rollback (`v1.2.0-rc.1` → `v1.2.0-rc.2`)
+#### Upgrading & Rollback (`0.2.0` Early-Development Reset)
 
-> **Release Status:** `v1.2.0-rc.2` is currently an unreleased candidate (`RELEASE_PUBLICATION_FROZEN`) pending explicit Project Owner authorization. Do not pull unpublished tags until release publication is authorized.
+> **Release Status & SemVer Transition Warning:** Core's early-development release target is `VIBRESS_VERSION=0.2.0` (`v0.2.0`, currently unreleased under `RELEASE_PUBLICATION_FROZEN` pending explicit Project Owner authorization). Core intentionally reset from legacy pre-GA `1.2.0-rc.*` candidate versioning to the `0.x` early-development SemVer line (`0.2.0`). Historical published releases (such as `v1.1.0` and `v1.2.0-rc.1`) remain immutable historical records and must never be re-labeled as `0.2.0`. Because SemVer sorters consider `1.x` greater than `0.2.0`, always pin `VIBRESS_VERSION=0.2.0` and verified image digests explicitly—never rely on unpinned SemVer auto-selection. Do not pull unpublished tags until release publication is authorized.
 
-- **Upgrade:** Back up PostgreSQL via `./scripts/backup.sh` before upgrading. Once `v1.2.0-rc.2` digests are published, pull the verified digests, run `docker compose -f compose.dist.yml run --rm migrate` (additive migrations `0000`–`0081`; migration `0061` is unchanged), and restart services. Existing Stripe-enabled `.env` files require no changes; new installations may omit `STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET`.
-- **Rollback:** Pin `compose.dist.yml` back to the immutable `v1.2.0-rc.1` image digests and restore the pre-upgrade database backup via `./scripts/restore.sh` if needed.
+- **Upgrade:** Back up PostgreSQL via `./scripts/backup.sh` before upgrading. Once `v0.2.0` (`VIBRESS_VERSION=0.2.0`) digests are published, pull the verified digests, run `docker compose -f compose.dist.yml run --rm migrate` (forward-only additive migrations `0000`–`0081`; migration `0061` is unchanged), and restart services. Existing Stripe-enabled `.env` files require no changes; new installations may omit `STRIPE_SECRET_KEY` and `STRIPE_WEBHOOK_SECRET`.
+- **Rollback:** Pin `compose.dist.yml` back to your previous verified immutable image digests (e.g. historical `v1.2.0-rc.1` or `v1.1.0`) and restore the pre-upgrade database backup via `./scripts/restore.sh` (migrations `0000`–`0081` are forward-only).
