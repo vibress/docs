@@ -37,7 +37,7 @@
       {
         "title": "التثبيت من المصدر للإصدار المنشور",
         "paragraphs": [
-          "يوثق دليل v1.1.0 نظام Linux ومعالجًا بنواتين افتراضيتين على الأقل وذاكرة 4 GB ومساحة 20 GB وDocker Engine 24+ وCompose v2. هذه متطلبات ذلك الدليل وليست ادعاءً عن الإصدارات المستقبلية.",
+          "يوثق دليل الاستضافة الذاتية نظام Linux ومعالجًا بنواتين افتراضيتين على الأقل وذاكرة 4 GB ومساحة 20 GB وDocker Engine 24+ وCompose v2. هذه متطلبات ذلك الدليل وليست ادعاءً عن الإصدارات المستقبلية.",
           "اتبع تعليمات الإصدار المحدد للتثبيت من المصدر، ولا تخلطها بأوامر فروع التطوير."
         ]
       },
@@ -50,8 +50,8 @@
     ],
     "links": [
       {
-        "label": "دليل الاستضافة الذاتية v1.1.0",
-        "url": "https://github.com/vibress/vibress/blob/v1.1.0/docs/deployment/SELF_HOSTING.md"
+        "label": "دليل الاستضافة الذاتية",
+        "url": "https://github.com/vibress/docs/blob/main/guides/deployment/SELF_HOSTING.md"
       },
       {
         "label": "اختيار الإصدار",
@@ -80,8 +80,8 @@
     ],
     "links": [
       {
-        "label": "دليل التشغيل v1.1.0",
-        "url": "https://github.com/vibress/vibress/blob/v1.1.0/docs/deployment/PRODUCTION.md"
+        "label": "دليل التشغيل",
+        "url": "https://github.com/vibress/docs/blob/main/guides/deployment/PRODUCTION.md"
       },
       {
         "label": "النسخ الاحتياطي والترقية",
@@ -117,8 +117,8 @@
         "url": "https://github.com/vibress/vibress/releases"
       },
       {
-        "label": "دليل التشغيل v1.1.0",
-        "url": "https://github.com/vibress/vibress/blob/v1.1.0/docs/deployment/PRODUCTION.md"
+        "label": "دليل التشغيل",
+        "url": "https://github.com/vibress/docs/blob/main/guides/deployment/PRODUCTION.md"
       }
     ]
   },
@@ -142,20 +142,20 @@
     ],
     "links": [
       {
-        "label": "توثيق v1.1.0",
-        "url": "https://github.com/vibress/vibress/tree/v1.1.0/docs"
+        "label": "توثيق Core",
+        "url": "https://github.com/vibress/vibress/tree/main/docs"
       },
       {
-        "label": "الإضافات v1.1.0",
-        "url": "https://github.com/vibress/vibress/tree/v1.1.0/docs/08-plugins"
+        "label": "الإضافات",
+        "url": "https://github.com/vibress/vibress/tree/main/docs/08-plugins"
       },
       {
-        "label": "الثيمات v1.1.0",
-        "url": "https://github.com/vibress/vibress/tree/v1.1.0/docs/themes"
+        "label": "الثيمات",
+        "url": "https://github.com/vibress/vibress/tree/main/docs/themes"
       },
       {
-        "label": "واجهات API v1.1.0",
-        "url": "https://github.com/vibress/vibress/tree/v1.1.0/docs/10-api"
+        "label": "واجهات API",
+        "url": "https://github.com/vibress/vibress/tree/main/docs/10-api"
       }
     ]
   },
@@ -216,18 +216,14 @@
       {
         "title": "التوثيق المنشور",
         "paragraphs": [
-          "يتوفر للإصدار v1.1.0 توثيق مصدر مثبت على وسم وملاحظات إصدار. راجع سياسة الدعم الحالية وسجل الإصدارات قبل اختيار الإصدار. ستضاف صفحات خاصة بالإصدارات الجديدة بعد التحقق من الملفات والتعليمات."
+          "الإصدار 0.2.0 هو أول إصدار رسمي مرتقب بينما أُحيلت مخرجات ما قبل إعادة الضبط السابقة للتقاعد. راجع سياسة الدعم الحالية وسجل الإصدارات قبل اختيار الإصدار. ستضاف صفحات خاصة بالإصدارات الجديدة بعد التحقق من الملفات والتعليمات."
         ]
       }
     ],
     "links": [
       {
-        "label": "ملاحظات إصدار v1.1.0",
-        "url": "https://github.com/vibress/vibress/releases/tag/v1.1.0"
-      },
-      {
-        "label": "توثيق v1.1.0",
-        "url": "https://github.com/vibress/vibress/tree/v1.1.0/docs"
+        "label": "توثيق Core",
+        "url": "https://github.com/vibress/vibress/tree/main/docs"
       },
       {
         "label": "جميع الإصدارات",

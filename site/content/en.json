@@ -37,7 +37,7 @@
       {
         "title": "Released source-based installation",
         "paragraphs": [
-          "The v1.1.0 guide documents Linux, at least 2 vCPU, 4 GB RAM, 20 GB storage, Docker Engine 24+ and Compose v2. These are the requirements of that guide, not a claim about future releases.",
+          "The self-hosting guide documents Linux, at least 2 vCPU, 4 GB RAM, 20 GB storage, Docker Engine 24+ and Compose v2. These are the requirements of that guide, not a claim about future releases.",
           "Use its tagged instructions for source-based deployment; do not combine them with commands from a development branch."
         ]
       },
@@ -50,8 +50,8 @@
     ],
     "links": [
       {
-        "label": "v1.1.0 self-hosting guide",
-        "url": "https://github.com/vibress/vibress/blob/v1.1.0/docs/deployment/SELF_HOSTING.md"
+        "label": "Self-hosting guide",
+        "url": "https://github.com/vibress/docs/blob/main/guides/deployment/SELF_HOSTING.md"
       },
       {
         "label": "Version selection",
@@ -80,8 +80,8 @@
     ],
     "links": [
       {
-        "label": "v1.1.0 operations manual",
-        "url": "https://github.com/vibress/vibress/blob/v1.1.0/docs/deployment/PRODUCTION.md"
+        "label": "Operations manual",
+        "url": "https://github.com/vibress/docs/blob/main/guides/deployment/PRODUCTION.md"
       },
       {
         "label": "Backup and upgrade",
@@ -117,8 +117,8 @@
         "url": "https://github.com/vibress/vibress/releases"
       },
       {
-        "label": "v1.1.0 operations manual",
-        "url": "https://github.com/vibress/vibress/blob/v1.1.0/docs/deployment/PRODUCTION.md"
+        "label": "Operations manual",
+        "url": "https://github.com/vibress/docs/blob/main/guides/deployment/PRODUCTION.md"
       }
     ]
   },
@@ -142,20 +142,20 @@
     ],
     "links": [
       {
-        "label": "v1.1.0 documentation",
-        "url": "https://github.com/vibress/vibress/tree/v1.1.0/docs"
+        "label": "Core documentation",
+        "url": "https://github.com/vibress/vibress/tree/main/docs"
       },
       {
-        "label": "v1.1.0 plugins",
-        "url": "https://github.com/vibress/vibress/tree/v1.1.0/docs/08-plugins"
+        "label": "Plugins",
+        "url": "https://github.com/vibress/vibress/tree/main/docs/08-plugins"
       },
       {
-        "label": "v1.1.0 themes",
-        "url": "https://github.com/vibress/vibress/tree/v1.1.0/docs/themes"
+        "label": "Themes",
+        "url": "https://github.com/vibress/vibress/tree/main/docs/themes"
       },
       {
-        "label": "v1.1.0 APIs",
-        "url": "https://github.com/vibress/vibress/tree/v1.1.0/docs/10-api"
+        "label": "APIs",
+        "url": "https://github.com/vibress/vibress/tree/main/docs/10-api"
       }
     ]
   },
@@ -216,18 +216,14 @@
       {
         "title": "Released documentation",
         "paragraphs": [
-          "v1.1.0 has tagged source documentation and release notes. Check the current support policy and release history before deciding which version to deploy. New releases will receive version-specific navigation only after the artifacts and instructions are verified."
+          "Core 0.2.0 is the upcoming first official release while previous pre-reset artifacts are retired. Check the current support policy and release history before deciding which version to deploy. New releases will receive version-specific navigation only after the artifacts and instructions are verified."
         ]
       }
     ],
     "links": [
       {
-        "label": "v1.1.0 release notes",
-        "url": "https://github.com/vibress/vibress/releases/tag/v1.1.0"
-      },
-      {
-        "label": "v1.1.0 documentation",
-        "url": "https://github.com/vibress/vibress/tree/v1.1.0/docs"
+        "label": "Core documentation",
+        "url": "https://github.com/vibress/vibress/tree/main/docs"
       },
       {
         "label": "All releases",
