@@ -7,11 +7,35 @@ Production operator CLI for managing self-hosted Vibress deployments.
 - Linux (`x86_64` / `amd64`, `aarch64` / `arm64`) with Node.js 24+ and Docker Engine 24+ / Compose v2
 - macOS (`arm64`, `x86_64`) for local operator workflows and Docker Desktop
 
+## Quick Start (English)
+
+```sh
+npm install -g @vibress/cli
+vibress install
+```
+
+- Default installation directory: **`~/vibress-instance`** (never overwrites `$HOME` or existing git repositories).
+- Default local URL: **`http://localhost:7777`** (Admin setup: **`http://localhost:7777/admin/setup`**).
+- Multiple isolated installations are supported automatically via unique persisted `COMPOSE_PROJECT_NAME` values in `.env` (`0600`). Existing legacy installations without `COMPOSE_PROJECT_NAME` retain `vibress-prod`.
+- Retrieve the setup key later in an interactive local terminal only when setup is incomplete: `vibress setup-token` (refuses `--json`, non-TTY, and CI).
+
+## بالعربية — البدء السريع
+
+```sh
+npm install -g @vibress/cli
+vibress install --lang ar
+```
+
+- مجلد التثبيت الافتراضي: **`~/vibress-instance`**.
+- الرابط المحلي الافتراضي: **`http://localhost:7777`** (إعداد لوحة التحكم: **`http://localhost:7777/admin/setup`**).
+- لعرض مفتاح الإعداد لاحقًا في طرفية محلية تفاعلية فقط: `vibress setup-token`.
+
 ## Commands
 
 | Command | Description | Destructive / Lock |
 |---|---|---|
-| `vibress install` | Run verified one-command installation in `--dir` | Locked |
+| `vibress install` | Run verified installation in `~/vibress-instance` (or `--dir`, `--port`, `--lang`) | Locked |
+| `vibress setup-token` | Display `VIBRESS_SETUP_TOKEN` in interactive local TTY when setup is incomplete | Read-only (TTY only) |
 | `vibress setup` | Generate `0600` `.env` with cryptographic secrets | Locked |
 | `vibress start` / `stop` / `restart` | Manage production Docker Compose services | Locked |
 | `vibress status` | Show container health (`--json` supported) | Read-only |
